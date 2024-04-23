@@ -10,12 +10,12 @@ function Layout() {
         </nav>
         <div className="topnav-">
           <div className="topnav-cart">
-            <Link to="/">
+            <Link to="/cart">
               <img className="cart-icon" src="/src/assets/shopping-cart.svg" alt="cart icon" />
               <span className="cart-number">0</span></Link>
           </div>
           <div className="topnav-user">
-            <Link to="/">Login</Link>
+            <Link to="/login">Login</Link>
           </div>
         </div>
       </nav>
