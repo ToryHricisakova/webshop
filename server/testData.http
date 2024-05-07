@@ -1,0 +1,60 @@
+// get all products
+GET http://localhost:3000/products HTTP/1.1
+
+###
+// get product
+GET http://localhost:3000/products/1 HTTP/1.1
+
+###
+// post product
+POST http://localhost:3000/products HTTP/1.1
+content-type: application/json
+
+{
+  "name":"Potato",
+  "price": 200,
+  "description": "A kind of eatable thing",
+  "imagePath": "ProductItems/Men/mp2.png"
+}
+
+###
+// delete product
+DELETE http://localhost:3000/products/2 HTTP/1.1
+
+###
+// get categories from product id
+GET http://localhost:3000/products/2/categories HTTP/1.1
+
+###
+// get products from category id
+GET http://localhost:3000/categories/7/products HTTP/1.1
+
+###
+// get user from id
+GET http://localhost:3000/users/1 HTTP/1.1
+
+###
+// post user
+POST http://localhost:3000/users HTTP/1.1
+content-type: application/json
+
+{
+  "name": "Bob New",
+  "email": "bob@new.com",
+  "password": "bob123"
+}
+
+
+###
+// post product to users cart
+POST http://localhost:3000/cart HTTP/1.1
+content-type: application/json
+
+{
+  "productId": 1,
+  "userId": 1
+}
+
+###
+// delete product from users cart
+DELETE http://localhost:3000/users/1/product/1 HTTP/1.1
