@@ -1,12 +1,19 @@
 nav {
-  padding: 20px 0;
+  padding: 20px 20px;
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
 
 nav a {
   color: black;
+}
+
+.topnav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
 }
 
 .topnav-cart {
@@ -21,8 +28,8 @@ nav a {
   width: 14px;
   height: 14px;
   position: absolute;
-  top: -8px;
-  right: 4px;
+  top: -9px;
+  right: -10px;
 
   text-align: center;
   font-size: .65rem;
@@ -31,4 +38,15 @@ nav a {
   border-radius: 14px;
   background-color: #00f;
   padding: 2px;
+}
+
+footer {
+  min-height: 100px;
+  background-color: black;
+  padding: 20px 20px;
+  color: #fff;
+}
+
+.margin-0-20 {
+  margin: 0 20px;
 }
