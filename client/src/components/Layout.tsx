@@ -1,10 +1,11 @@
 import {Link, Outlet} from "react-router-dom";
+import CategoryList from "./CategoryList.tsx";
 
 function Layout() {
   return (
     <>
       <nav>
-        <div className="topnav-logo"><Link to="/"><img src="/vite.svg" alt="logo"/></Link></div>
+        <div className="topnav-logo"><Link to="/"><img src="./src/assets/itu-logo.svg" alt="logo"/></Link></div>
         <div className="topnav">
           <Link to="/products/men">Men</Link>
           <Link to="/products/women">Women</Link>
@@ -28,10 +29,22 @@ function Layout() {
         </div>
       </nav>
 
-      <div className="margin-0-20"><Outlet /></div>
+      <div className="full-height margin-0-20"><Outlet /></div>
 
       <footer>
-        <p>This is the footer</p>
+        <div className="footer-nav">
+          <Link to="/products/men">Men</Link>
+          <div className="indent"><CategoryList gender='men'/></div>
+          <Link to="/products/women">Women</Link>
+          <div className="indent"><CategoryList gender='women'/></div>
+        </div>
+        <div className="footer-right">
+          <Link to="/"><img className="footer-logo" src="./src/assets/itu-logo-white.svg" alt="logo"/></Link>
+          <p style={{textAlign: "right"}}>
+            ITU styles<br/>
+            Some adress 22<br/>
+            Denmark</p>
+        </div>
       </footer>
     </>
   )

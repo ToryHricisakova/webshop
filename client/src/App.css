@@ -16,6 +16,11 @@ nav a {
   align-items: center;
 }
 
+.topnav-logo img {
+  height: 50px;
+  aspect-ratio: 1 / 1;
+}
+
 .topnav-cart {
   position: relative;
 }
@@ -43,10 +48,33 @@ nav a {
 footer {
   min-height: 100px;
   background-color: black;
-  padding: 20px 20px;
+  padding: 80px 20px;
   color: #fff;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-right {
+  align-self: flex-end;
+}
+
+.footer-logo {
+  height: 100px;
 }
 
 .margin-0-20 {
   margin: 0 20px;
+}
+
+.full-height {
+  min-height: 80vh;
+}
+
+.indent {
+  margin-left: 20px;
 }
