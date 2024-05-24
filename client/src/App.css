@@ -30,7 +30,7 @@ nav {
   position: sticky;
   top: 0;
   background-color: var(--primary-color);
-  color: var(--white-color); /* Set the text color for all text inside nav */
+  color: var(--white-color);
 }
 
 .topnav {
