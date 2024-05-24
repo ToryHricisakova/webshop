@@ -1,6 +1,6 @@
 import * as fs from "fs/promises";
+const DATA_FILE = "./data/data.json";
 
-const DATA_FILE = "./webshop/data/data.json";
 
 
 export async function getAll() {
@@ -18,7 +18,7 @@ export async function getAll() {
     }
 }
 
-function incrementId(specificArray) {
+export function incrementId(specificArray) {
     let highestId = specificArray.reduce(
         (maxId, curr) =>
             Math.max(maxId, parseInt(curr.id, 10)), 0);
@@ -27,7 +27,7 @@ function incrementId(specificArray) {
 
 }
 
-async function save(data) {
+export async function save(data) {
     const dataJSON = JSON.stringify(data, null, 4);
     await fs.writeFile(DATA_FILE, dataJSON);
 }

@@ -2,6 +2,10 @@
 GET http://localhost:3000/products HTTP/1.1
 
 ###
+// get all products from gender
+GET http://localhost:3000/products/men HTTP/1.1
+
+###
 // get product
 GET http://localhost:3000/products/1 HTTP/1.1
 
