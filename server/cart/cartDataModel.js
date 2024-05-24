@@ -1,4 +1,4 @@
-import { getAll, save } from './webshop/client/API/utilityFunctions/utilityFunctions.js';
+import { getAll, save } from './webshop/server/utilityFunctions/utilityFunctions.js';
 
 
 export async function getCartByUserId(id) {
