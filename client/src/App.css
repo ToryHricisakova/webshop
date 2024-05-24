@@ -1,9 +1,14 @@
+/* Nav CSS*/
+
 nav {
-  padding: 20px 20px;
+  padding: 10px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+  position: sticky;
+  top: 0;
+  background-color: #87898f;
 }
 
 nav a {
@@ -37,13 +42,15 @@ nav a {
   right: -10px;
 
   text-align: center;
-  font-size: .65rem;
+  font-size: 0.65rem;
   font-weight: 700;
   color: #fff;
   border-radius: 14px;
-  background-color: #FF9300;
+  background-color: #ff9300;
   padding: 2px;
 }
+
+/* Footer CSS*/
 
 footer {
   min-height: 100px;
