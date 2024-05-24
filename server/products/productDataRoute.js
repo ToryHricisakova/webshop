@@ -1,0 +1,32 @@
+import express from 'express'
+import {
+    getAllProducts,
+    postProduct,
+    getProduct,
+    deleteProduct,
+
+    getAllCategories,
+    getCategory,
+
+    getProductCategories,
+    getCategoryProducts,
+} from './productDataController.js'
+
+export const productDataRouter = express.Router();
+
+// middleware specific to this route
+productDataRouter.use(express.json())
+
+// product route handlers
+productDataRouter.get("/products", getAllProducts);
+productDataRouter.post("/products", postProduct);
+productDataRouter.get("/products/:id", getProduct);
+productDataRouter.delete("/products/:id", deleteProduct);
+
+// categories route handlers
+productDataRouter.get("/categories", getAllCategories);
+productDataRouter.get("/categories/:id", getCategory);
+
+// productCategories route handlers
+productDataRouter.get("/products/:id/categories", getProductCategories)
+productDataRouter.get("/categories/:id/products", getCategoryProducts)
