@@ -1,13 +1,36 @@
+/* Variables */
+:root {
+  --primary-color: #87898f;
+  --secondary-color: #ff9300;
+  --background-color: black;
+  --text-color: black;
+  --white-color: #fff;
+}
+
+/* General Styles */
+.margin-0-20 {
+  margin: 0 20px;
+}
+
+.full-height {
+  min-height: 80vh;
+}
+
+.indent {
+  margin-left: 20px;
+}
+
+/* Nav */
 nav {
   padding: 20px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-}
-
-nav a {
-  color: black;
+  position: sticky;
+  top: 0;
+  background-color: var(--primary-color);
+  color: var(--white-color);
 }
 
 .topnav {
@@ -35,21 +58,21 @@ nav a {
   position: absolute;
   top: -9px;
   right: -10px;
-
   text-align: center;
-  font-size: .65rem;
+  font-size: 0.65rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--white-color);
   border-radius: 14px;
-  background-color: #FF9300;
+  background-color: var(--secondary-color);
   padding: 2px;
 }
 
+/* Footer CSS */
 footer {
   min-height: 100px;
-  background-color: black;
+  background-color: var(--background-color);
   padding: 80px 20px;
-  color: #fff;
+  color: var(--white-color);
   display: flex;
   justify-content: space-between;
 }
@@ -65,16 +88,4 @@ footer {
 
 .footer-logo {
   height: 100px;
-}
-
-.margin-0-20 {
-  margin: 0 20px;
-}
-
-.full-height {
-  min-height: 80vh;
-}
-
-.indent {
-  margin-left: 20px;
 }
