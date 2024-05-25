@@ -1,6 +1,8 @@
+import ProductCard from "../components/ProductCard.tsx"
+
 function Home() {
   return (
-    <p>Home</p>
+    <><p>Home</p><ProductCard /></>
   )
 }
 

@@ -1,5 +1,9 @@
+import { useParams } from 'react-router-dom';
+
 function Product() {
-  return <p>Product</p>
+  const { product } = useParams();
+
+  return <p>Product { product }</p>
 }
 
 export default Product;

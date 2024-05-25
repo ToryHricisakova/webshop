@@ -15,7 +15,8 @@ function App() {
             <Route index element={<Home />} />
             <Route path="/cart" element={<Cart />} />
             <Route path="/products/:gender" element={<Products />} />
-            <Route path="/product" element={<Product />} />
+            <Route path="/products/:gender/:category" element={<Products />} />
+            <Route path="/product/:product" element={<Product />} />
           </Route>
         </Routes>
       </BrowserRouter>
