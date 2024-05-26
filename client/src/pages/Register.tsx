@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import '../App.css';
 
 const Register: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -24,12 +25,13 @@ const Register: React.FC = () => {
     localStorage.setItem('username', formData.username);
     // Redirect to home page
     navigate('/');
+    window.location.reload();
   };
 
   return (
-    <div>
+    <div className="register-container">
       <h2>Register</h2>
-      <form onSubmit={handleSubmit}>
+      <form className="register-form" onSubmit={handleSubmit}>
         <div>
           <label htmlFor="username">Username:</label>
           <input
