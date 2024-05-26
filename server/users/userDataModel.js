@@ -1,4 +1,4 @@
-import { getAll, incrementId, save } from './webshop/client/API/utilityFunctions/utilityFunctions.js';
+import { getAll, incrementId, save } from '../utilityFunctions/utilityFunctions.js';
 
 
 export async function getUserById(id) {

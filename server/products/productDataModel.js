@@ -1,8 +1,7 @@
 import * as fs from "fs/promises";
+const DATA_FILE = "./data/data.json";
 
-const DATA_FILE = "./webshop/server/data/data.json";
-
-import { getAll, incrementId, save } from './webshop/server/utilityFunctions/utilityFunctions.js';
+import { getAll, incrementId, save } from '../utilityFunctions/utilityFunctions.js';
 
 
 export async function getAllProducts() {

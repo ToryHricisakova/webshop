@@ -1,10 +1,9 @@
 import express from "express";
 import cors from 'cors';
 
-import {userDataRouter} from "./webshop/server/users/userDataRoute.js";
-import {cartDataRouter} from "./webshop/server/cart/cartDataRoute.js";
-import {productDataRouter} from "./webshop/server/products/productDataRoute.js";
-
+import {userDataRouter} from "./users/userDataRoute.js";
+import {cartDataRouter} from "./cart/cartDataRoute.js";
+import {productDataRouter} from "./products/productDataRoute.js";
 
 const app = express();
 const PORT = 3000;
