@@ -1,6 +1,8 @@
+import WelcomeMessage from '../components/WelcomeMessage.tsx';
+
 function Home() {
   return (
-    <p>Home</p>
+    <><p>Home</p><WelcomeMessage /></>
   )
 }
 

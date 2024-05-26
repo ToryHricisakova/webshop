@@ -5,6 +5,7 @@ import Home from "./pages/Home.tsx";
 import Cart from "./pages/Cart.tsx";
 import Products from "./pages/Products.tsx";
 import Product from "./pages/Product.tsx";
+import Register from "./pages/Register.tsx";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
             <Route path="/cart" element={<Cart />} />
             <Route path="/products/:gender" element={<Products />} />
             <Route path="/product" element={<Product />} />
+            <Route path="/register" element={<Register />} />
           </Route>
         </Routes>
       </BrowserRouter>

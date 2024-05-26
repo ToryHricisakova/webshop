@@ -1,6 +1,20 @@
+import React, { useEffect, useState } from 'react';
 import {Link, Outlet} from "react-router-dom";
+import { handleLogout } from "./WelcomeMessage";
 
-function Layout() {
+const Layout: React.FC = () => {
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  useEffect(() => {
+    const storedUsername = localStorage.getItem('username');
+    setIsLoggedIn(!!storedUsername);
+  }, []);
+
+  const onLogout = () => {
+    handleLogout();
+    setIsLoggedIn(false);
+  };
+
   return (
     <>
       <nav>
@@ -10,8 +24,11 @@ function Layout() {
           <Link to="/products/women">Women</Link>
         </div>
         <div className="topnav">
-          <div className="topnav-user">
-            <Link to="/login">Login</Link>
+          <div className="topnav-user-login">
+          {!isLoggedIn && <Link to="/register">Login</Link>}
+          </div>
+          <div className="topnav-user-logout">
+          {isLoggedIn && <button onClick={onLogout}>Logout</button>}
           </div>
           <div className="topnav-cart">
             <Link to="/cart">
