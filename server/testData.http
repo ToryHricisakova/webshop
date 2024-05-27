@@ -31,7 +31,7 @@ GET http://localhost:3000/products/2/categories HTTP/1.1
 
 ###
 // get products from category id
-GET http://localhost:3000/categories/7/products HTTP/1.1
+GET http://localhost:3000/categories/0/products HTTP/1.1
 
 ###
 // get user from id
@@ -66,3 +66,7 @@ content-type: application/json
 ###
 // delete product from users cart
 DELETE http://localhost:3000/users/1/product/1 HTTP/1.1
+
+###
+// get products from gender
+GET http://localhost:3000/categories/Male HTTP/1.1

@@ -177,30 +177,30 @@
             "gender": "Female"
         },
         {
-            "id": 7,
+            "id": 0,
             "name": "Featured"
         }
     ],
     "productCategories": [
         {
             "productId": 1,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 10,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 2,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 9,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 8,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 1,
