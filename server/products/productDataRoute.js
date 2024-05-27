@@ -9,6 +9,7 @@ import {
     getCategory,
 
     getProductCategories,
+    getGenderCategories,
     getCategoryProducts,
 } from './productDataController.js'
 
@@ -25,6 +26,7 @@ productDataRouter.delete("/products/:id", deleteProduct);
 
 // categories route handlers
 productDataRouter.get("/categories", getAllCategories);
+productDataRouter.get("/categories/:gender", getGenderCategories);
 productDataRouter.get("/categories/:id", getCategory);
 
 // productCategories route handlers

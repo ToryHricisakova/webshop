@@ -15,7 +15,7 @@ app.use(express.json());
 app.use(cors());
 
 // paths '/data' are handled by productRouter
-app.use(productDataRouter)
+app.use(userDataRouter, cartDataRouter, productDataRouter)
 
 app.get("/", (req, res) => {
     res.send("Server: Running!")

@@ -1,19 +1,47 @@
+/* Variables */
+:root {
+  --primary-color: #87898f;
+  --secondary-color: #ff9300;
+  --background-color: black;
+  --text-color: black;
+  --white-color: #fff;
+}
+
+/* General Styles */
+.margin-0-20 {
+  margin: 0 20px;
+}
+
+.full-height {
+  min-height: 80vh;
+}
+
+.indent {
+  margin-left: 20px;
+}
+
+/* Nav */
 nav {
   padding: 20px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-}
-
-nav a {
-  color: black;
+  position: sticky;
+  top: 0;
+  background-color: var(--primary-color);
+  color: var(--white-color);
 }
 
 .topnav {
   display: flex;
   gap: 20px;
   align-items: center;
+}
+
+.topnav-logo img {
+  height: 50px;
+  aspect-ratio: 1 / 1;
 }
 
 .topnav-cart {
@@ -30,79 +58,34 @@ nav a {
   position: absolute;
   top: -9px;
   right: -10px;
-
   text-align: center;
-  font-size: .65rem;
+  font-size: 0.65rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--white-color);
   border-radius: 14px;
-  background-color: #00f;
+  background-color: var(--secondary-color);
   padding: 2px;
 }
 
+/* Footer CSS */
 footer {
   min-height: 100px;
-  background-color: black;
-  padding: 20px 20px;
-  color: #fff;
+  background-color: var(--background-color);
+  padding: 80px 20px;
+  color: var(--white-color);
+  display: flex;
+  justify-content: space-between;
 }
 
-.margin-0-20 {
-  margin: 0 20px;
-}
-
-/* Register.css */
-
-.register-container {
+.footer-nav {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  padding: 20px;
-  max-width: 400px;
-  margin: auto;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-  background-color: #f9f9f9;
 }
 
-.register-container h2 {
-  margin-bottom: 20px;
+.footer-right {
+  align-self: flex-end;
 }
 
-.register-form {
-  width: 100%;
-}
-
-.register-form div {
-  margin-bottom: 15px;
-}
-
-.register-form label {
-  display: block;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
-
-.register-form input {
-  width: calc(100% - 20px);
-  padding: 8px 10px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
-}
-
-.register-form button {
-  width: 100%;
-  padding: 10px 0;
-  border: none;
-  border-radius: 4px;
-  background-color: #007bff;
-  color: #fff;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-.register-form button:hover {
-  background-color: #0056b3;
+.footer-logo {
+  height: 100px;
 }
