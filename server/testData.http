@@ -48,6 +48,10 @@ content-type: application/json
   "password": "bob123"
 }
 
+###
+// get product from users cart
+GET http://localhost:3000/users/1/cart HTTP/1.1
+content-type: application/json
 
 ###
 // post product to users cart

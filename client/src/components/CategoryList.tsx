@@ -6,7 +6,7 @@ function CategoryList({ gender }: { gender: string }) {
   return (
     <>
       {categories.map((category) => (
-        <div key={category}>
+        <div key={gender}>
           <Link to={`/products/${gender}/${category}`}>{category}</Link>
         </div>
       ))}
