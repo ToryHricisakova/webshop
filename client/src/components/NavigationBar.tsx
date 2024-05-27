@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import logo from '../assets/itu-logo.svg';
+import DarkMode from './DarkMode.tsx';
 
 function NavigationBar() {
   return (
@@ -14,6 +15,7 @@ function NavigationBar() {
         <Link to="/products/women">Women</Link>
       </div>
       <div className="topnav">
+        <DarkMode/>
         <div className="topnav-user">
           <Link to="/login">Login</Link>
         </div>
