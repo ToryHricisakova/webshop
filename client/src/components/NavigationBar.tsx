@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom';
-import logo from '../assets/itu-logo.svg';
-import DarkMode from './DarkMode.tsx';
+import { Link } from "react-router-dom";
+import logo from "../assets/itu-logo.svg";
+import DarkMode from "./DarkMode.tsx";
 
 function NavigationBar() {
   return (
@@ -8,6 +8,7 @@ function NavigationBar() {
       <div className="topnav-logo">
         <Link to="/">
           <img src={logo} alt="logo" />
+          <a className="navbar-brand">ITU STYLE</a>
         </Link>
       </div>
       <div className="topnav">
@@ -15,7 +16,7 @@ function NavigationBar() {
         <Link to="/products/women">Women</Link>
       </div>
       <div className="topnav">
-        <DarkMode/>
+        <DarkMode />
         <div className="topnav-user">
           <Link to="/login">Login</Link>
         </div>
@@ -37,12 +38,14 @@ function NavigationBar() {
               <circle cx="20" cy="21" r="1"></circle>
               <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
             </svg>
-            <span className="cart-number" id="cart-number">0</span>
+            <span className="cart-number" id="cart-number">
+              0
+            </span>
           </Link>
         </div>
       </div>
     </nav>
   );
-};
+}
 
 export default NavigationBar;

@@ -1,4 +1,4 @@
-/* Variables */
+/* Colors */
 :root {
   --primary-color: #c6c7ca; /* Light grey color for light mode */
   --secondary-color: #ff9300; /* Orange color */
@@ -59,6 +59,126 @@ body {
   margin-top: -10px;
 }
 
+/* General container and row styling */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.featured-products {
+  margin-top: 20px;
+}
+
+/* Column styling */
+.col {
+  position: relative;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-index {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.row-cols-1 > * {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.row-cols-md-3 > * {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+}
+
+/* Card styling */
+.card-deck {
+  display: flex;
+  flex-direction: row;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.price-text {
+  font-size: 14px;
+  margin-top: -10px;
+}
+
+.btn {
+  background-color: #434544;
+  color: white;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  width: 100%;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.btn:hover {
+  background-color: #878787;
+}
+
+.card-tag {
+  position: absolute;
+  background-color: #b8b8b8;
+  color: black;
+  font-size: 12px;
+  margin: 10px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other (and change the direction - make the "cart" column go on top) */
+@media (max-width: 800px) {
+  .row {
+    flex-direction: column-reverse;
+  }
+  .col-25 {
+    margin-bottom: 20px;
+  }
+}
+
 /* Nav */
 nav {
   padding: 20px 20px;
@@ -70,6 +190,11 @@ nav {
   top: 0;
   background-color: var(--primary-color);
   color: var(--text-color);
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-weight: bold;
 }
 
 .topnav {
@@ -176,7 +301,7 @@ input:checked + .slider:before {
 footer {
   min-height: 100px;
   background-color: var(
-    --primary-color
+    --footer-color
   ); /* Use the same background color as the navbar */
   padding: 80px 20px;
   color: var(--text-color); /* Use the same text color as the navbar */
@@ -198,16 +323,6 @@ footer {
 }
 
 /* productCard */
-
-/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other (and change the direction - make the "cart" column go on top) */
-@media (max-width: 800px) {
-  .row {
-    flex-direction: column-reverse;
-  }
-  .col-25 {
-    margin-bottom: 20px;
-  }
-}
 
 .card-title {
   font-size: 16px;
