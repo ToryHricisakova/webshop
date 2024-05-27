@@ -1,5 +1,4 @@
 import { Link, Outlet } from "react-router-dom";
-import CategoryList from "./CategoryList.tsx";
 import footerLogo from '../assets/itu-logo-white.svg';
 import NavigationBar from "./NavigationBar.tsx";
 
@@ -16,11 +15,9 @@ function Layout() {
         <div className="footer-nav">
           <Link to="/products/men">Men</Link>
           <div className="indent">
-            <CategoryList gender="men" />
           </div>
           <Link to="/products/women">Women</Link>
           <div className="indent">
-            <CategoryList gender="women" />
           </div>
         </div>
         <div className="footer-right">

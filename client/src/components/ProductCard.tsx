@@ -1,23 +1,23 @@
-function ProductCard(){
+import AddToCartButton from "./AddToCartButton";
+import { Product } from "../types/Product";
+import { Link } from "react-router-dom";
+
+function ProductCard({ product }: { product: Product }) {
   return (
-    <div className="col mb-4" style={{ maxWidth: '400px' }}>
-      <a 
-        className="card-link" 
-   
-        href="product.html"
-      >
-        <div className="card">
-          <div className="card-tag">Featured</div>
+    <div style={{ maxWidth: '400px' }}>
+      <div className="card">
+        <div className="card-tag">Featured</div>
+        <Link to={`/product/${product.id}`}>
           <img src="./src/assets/itu-logo.svg" className="card-img-top" />
-          <div className="card-body">
-            <h5 className="card-title">{}</h5>
-            <p className="price-text">{} dkk</p>
-            <button className="btn btn-sm btn-primary add-to-cart-button">
-              Add to Cart
-            </button>
-          </div>
+        </Link>
+        <div className="card-body">
+          <Link to={`/product/${product.id}`}>
+            <h5 className="card-title">{product.name}</h5>
+          </Link>
+          <p className="price-text">{product.price} dkk</p>
+          <AddToCartButton productId={product.id} />
         </div>
-      </a>
+      </div>
     </div>
   );
 };
