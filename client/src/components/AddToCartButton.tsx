@@ -1,4 +1,8 @@
+import { useCartNumber } from "../components/CartContext"
+
 function AddToCartButton({ productId } : {productId: number}) {
+  const { updateCartNumber } = useCartNumber();
+
   const formData = {
     productId: productId,
     userId: 1
@@ -20,10 +24,12 @@ function AddToCartButton({ productId } : {productId: number}) {
       })
       .then(data => {
         console.log(data);
+        updateCartNumber();
       })
       .catch(error => {
         console.error('There has been a problem with your fetch operation:', error);
       });
+
   };
 
   return (

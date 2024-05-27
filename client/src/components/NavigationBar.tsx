@@ -1,27 +1,16 @@
-import {useEffect, useState} from 'react'
+import {useEffect } from 'react'
 import { Link } from 'react-router-dom';
 import logo from '../assets/itu-logo.svg';
+import { useCartNumber } from './CartContext';
 
 
 function NavigationBar() {
-  const [cartCount, setCartCount] = useState(0);
+  const { cartNumber, updateCartNumber } = useCartNumber();
 
+  // Initial fetch when component mounts
   useEffect(() => {
-    fetch('http://localhost:3000/users/1/cart', {
-      method: 'GET',
-      headers: {'Content-Type': 'application/json;charset=utf-8'}
-    })
-      .then(response => {
-        if (!response.ok) {
-          throw new Error(`HTTP error! status: ${response.status}`);
-        }
-        return response.json();
-      })
-      .then(data => {
-        console.log(data);
-        setCartCount(data.length)
-      })
-  }, []);
+    updateCartNumber();
+  }, [updateCartNumber]);
 
 
   return (
@@ -57,7 +46,7 @@ function NavigationBar() {
               <circle cx="20" cy="21" r="1"></circle>
               <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
             </svg>
-            <span className="cart-number" id="cart-number">{cartCount}</span>
+            <span className="cart-number" id="cart-number">{cartNumber}</span>
           </Link>
         </div>
       </div>
