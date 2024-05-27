@@ -2,10 +2,11 @@ import { useCartNumber } from "../components/CartContext"
 
 function AddToCartButton({ productId } : {productId: number}) {
   const { updateCartNumber } = useCartNumber();
+  const userId: number = parseInt(localStorage.getItem('userId') || '0');
 
   const formData = {
     productId: productId,
-    userId: 1
+    userId: userId
   };
 
   const pressed = () => {

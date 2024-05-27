@@ -13,10 +13,11 @@ const CartNumberContext = createContext<CartNumberContextType | undefined>(undef
 // Create a provider component
 const CartNumberProvider = ({ children }: { children: ReactNode }) => {
   const [cartNumber, setCartNumber] = useState<number>(0);
+  const userId: number = parseInt(localStorage.getItem('userId') || '0');
 
   // Function to fetch the cart number from the API and update the context state
   const updateCartNumber = useCallback(() => {
-    fetch('http://localhost:3000/users/1/cart', {
+    fetch(`http://localhost:3000/users/${userId}/cart`, {
       method: 'GET',
       headers: { 'Content-Type': 'application/json;charset=utf-8' }
     })
