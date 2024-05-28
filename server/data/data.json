@@ -461,6 +461,10 @@
         {
             "productId": 1,
             "userId": 4
+        },
+        {
+            "productId": 2,
+            "userId": 4
         }
     ]
 }

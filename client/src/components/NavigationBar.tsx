@@ -16,19 +16,19 @@ function NavigationBar() {
   return (
     <nav>
       <div className="topnav-logo">
-        <Link to="/">
+        <Link to="/" style={{display: 'flex', gap: '20px', alignItems: 'center'}}>
           <img src={logo} alt="logo" />
-          <p className="navbar-brand">ITU STYLE</p>
+          <h3 className="navbar-brand">ITU STYLE</h3>
         </Link>
       </div>
       <div className="topnav">
-        <Link to="/products?gender=Male">Men</Link>
-        <Link to="/products?gender=Female">Women</Link>
+        <Link className="topnav-link" to="/products?gender=Male">Men</Link>
+        <Link className="topnav-link" to="/products?gender=Female">Women</Link>
       </div>
       <div className="topnav">
         <DarkMode />
         <div className="topnav-user">
-          <Link to="/register">Login</Link>
+          <Link className="topnav-link" to="/register">Login</Link>
         </div>
         <div className="topnav-cart">
           <Link to="/cart">
