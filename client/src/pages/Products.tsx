@@ -2,6 +2,7 @@ import { useSearchParams } from 'react-router-dom';
 import SortByCategories from '../components/SortByCategories';
 import ProductsFilter from '../components/Products'
 
+
 function Products() {
   const [searchParams] = useSearchParams();
   const gender = searchParams.get('gender');

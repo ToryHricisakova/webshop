@@ -1,6 +1,6 @@
 import * as fs from "fs/promises";
-const DATA_FILE = "./data/data.json";
 
+const DATA_FILE = "./data/data.json";
 
 
 export async function getAll() {

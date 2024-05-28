@@ -11,7 +11,7 @@ function ProductCard({ product }: { product: Product }) {
           <img src={product.imagePath} className="card-img-top" />
         </Link>
         <div className="card-body">
-          <Link to={`/product/${product.id}`}>
+          <Link to={`/products/${product.id}`}>
             <h5 className="card-title">{product.name}</h5>
           </Link>
           <p className="price-text">{product.price} dkk</p>
