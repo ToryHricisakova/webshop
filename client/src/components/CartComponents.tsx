@@ -1,7 +1,6 @@
 import React from 'react';
 import { Product } from '../types/Product';
 
-// Define the CartForm component
 export const CartForm: React.FC = () => {
   return (
     <div className="col-50 col-md-6">
@@ -18,7 +17,6 @@ export const CartForm: React.FC = () => {
               <input type="text" id="adr" name="address" placeholder="542 W. 15th Street" className="form-control" />
               <label htmlFor="city"><i className="fa fa-institution"></i> City</label>
               <input type="text" id="city" name="city" placeholder="New York" className="form-control" />
-
               <div className="row">
                 <div className="col-50">
                   <label htmlFor="state">State</label>
@@ -45,7 +43,6 @@ export const CartForm: React.FC = () => {
               <input type="text" id="ccnum" name="cardnumber" placeholder="1111-2222-3333-4444" className="form-control" />
               <label htmlFor="expmonth">Exp Month</label>
               <input type="text" id="expmonth" name="expmonth" placeholder="September" className="form-control" />
-
               <div className="row">
                 <div className="col-50">
                   <label htmlFor="expyear">Exp Year</label>
@@ -68,14 +65,12 @@ export const CartForm: React.FC = () => {
   );
 };
 
-// Define props interface for CartItems component
 interface CartItemsProps {
   items: Product[];
   deleteCartItem: (productId: number) => void;
   totalPrice: number;
 }
 
-// Define the CartItems component
 export const CartItems: React.FC<CartItemsProps> = ({ items, deleteCartItem, totalPrice }) => {
   return (
     <div className="col-50 col-md-6">
