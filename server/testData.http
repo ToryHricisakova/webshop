@@ -66,3 +66,7 @@ content-type: application/json
 ###
 // delete product from users cart
 DELETE http://localhost:3000/users/1/product/1 HTTP/1.1
+
+###
+
+GET http://localhost:3000/products/Male HTTP/1.1
