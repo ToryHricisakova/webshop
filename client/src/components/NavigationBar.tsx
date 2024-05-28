@@ -1,6 +1,8 @@
+
+import { Link } from "react-router-dom";
+import logo from "../assets/itu-logo.svg";
+import DarkMode from "./DarkMode.tsx";
 import {useEffect } from 'react'
-import { Link } from 'react-router-dom';
-import logo from '../assets/itu-logo.svg';
 import { useCartNumber } from './CartContext';
 
 
@@ -18,6 +20,7 @@ function NavigationBar() {
       <div className="topnav-logo">
         <Link to="/">
           <img src={logo} alt="logo" />
+          <a className="navbar-brand">ITU STYLE</a>
         </Link>
       </div>
       <div className="topnav">
@@ -25,6 +28,7 @@ function NavigationBar() {
         <Link to="/products?gender=Female">Women</Link>
       </div>
       <div className="topnav">
+        <DarkMode />
         <div className="topnav-user">
           <Link to="/login">Login</Link>
         </div>
@@ -52,6 +56,6 @@ function NavigationBar() {
       </div>
     </nav>
   );
-};
+}
 
 export default NavigationBar;
