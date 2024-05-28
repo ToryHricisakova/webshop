@@ -2,13 +2,21 @@ import { useState, useEffect } from 'react';
 import { Product } from "../types/Product"; // Imports interface for Product
 import ProductCard from "./ProductCard";
 
-function Products() {
+function ProductsFilter({ gender, categoryId }: { gender: string | null , categoryId: number | null } ) {
   const [products, setProducts] = useState<Product[]>([]);
   const [error, setError] = useState<string | null>(null);
 
+  let fetchQuery =  `http://localhost:3000/products/`;
+  if (gender) fetchQuery += `gender/${gender}`;
+  if (gender && categoryId) fetchQuery += `/`;
+  if (categoryId) fetchQuery += `categories/${categoryId}`;
+
+  console.log(gender, categoryId)
+  console.log(fetchQuery)
+
   // Fetches products from server
   useEffect(() => {
-    fetch('http://localhost:3000/products', {
+    fetch(`${fetchQuery}`, {
       method: 'GET',
       headers: {'Content-Type': 'application/json;charset=utf-8'}
     })
@@ -24,7 +32,7 @@ function Products() {
       .catch(error => {
         setError(error.message);
       });
-  }, []);
+  }, [gender, categoryId]);
   if (error) { return <div>Error: {error}</div>; }
 
   return (
@@ -36,4 +44,4 @@ function Products() {
   );
 }
 
-export default Products;
+export default ProductsFilter;

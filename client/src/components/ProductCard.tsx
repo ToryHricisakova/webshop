@@ -7,8 +7,8 @@ function ProductCard({ product }: { product: Product }) {
     <div style={{ maxWidth: '400px' }}>
       <div className="card">
         <div className="card-tag">Featured</div>
-        <Link to={`/products/${product.id}`}>
-          <img src="./src/assets/itu-logo.svg" className="card-img-top" />
+        <Link to={`/product/${product.id}`}>
+          <img src={product.imagePath} className="card-img-top" />
         </Link>
         <div className="card-body">
           <Link to={`/products/${product.id}`}>

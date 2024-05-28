@@ -1,13 +1,36 @@
-/* Variables */
+/* Colors */
 :root {
-  --primary-color: #87898f;
+  --primary-color: #c6c7ca; /* Light grey color for light mode */
+  --secondary-color: #ff9300; /* Orange color */
+  --background-color: white; /* Background color for light mode */
+  --text-color: black; /* Text color for light mode */
+  --white-color: #fff; /* White color */
+  --footer-color: #333;
+}
+
+[data-theme="dark"] {
+  --primary-color: #333; /* Dark grey color for dark mode */
   --secondary-color: #ff9300;
-  --background-color: black;
-  --text-color: black;
-  --white-color: #fff;
+  --background-color: #838282; /* Background color for dark mode */
+  --text-color: white; /* Text color for dark mode */
+  --footer-color: black;
+}
+
+[data-theme="light"] {
+  --primary-color: #c6c7ca; /* Light grey color for light mode */
+  --secondary-color: #ff9300;
+  --background-color: white; /* Background color for light mode */
+  --text-color: black; /* Text color for light mode */
+  --footer-color: #333;
 }
 
 /* General Styles */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
 .margin-0-20 {
   margin: 0 20px;
 }
@@ -20,6 +43,142 @@
   margin-left: 20px;
 }
 
+.btn {
+  background-color: #343a40; /* Sets the background color to a dark gray */
+  border: #343a40; /* Sets the border color to the same dark gray */
+  font-size: 12px; /* Sets the font size to 12 pixels */
+  margin-top: -10px; /* Adds a top margin of -10 pixels (negative margin) */
+}
+
+.btn:hover {
+  background-color: #878787; /* Changes the background color when the button is hovered over */
+}
+
+.price-text {
+  font-size: 14px;
+  margin-top: -10px;
+}
+
+/* General container and row styling */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.featured-products {
+  margin-top: 20px;
+}
+
+/* Column styling */
+.col {
+  position: relative;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-index {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.row-cols-1 > * {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.row-cols-md-3 > * {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+}
+
+/* Card styling */
+.card-deck {
+  display: flex;
+  flex-direction: row;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.price-text {
+  font-size: 14px;
+  margin-top: -10px;
+}
+
+.btn {
+  background-color: #434544;
+  color: white;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  width: 100%;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.btn:hover {
+  background-color: #878787;
+}
+
+.card-tag {
+  position: absolute;
+  background-color: #b8b8b8;
+  color: black;
+  font-size: 12px;
+  margin: 10px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other (and change the direction - make the "cart" column go on top) */
+@media (max-width: 800px) {
+  .row {
+    flex-direction: column-reverse;
+  }
+  .col-25 {
+    margin-bottom: 20px;
+  }
+}
+
 /* Nav */
 nav {
   padding: 20px 20px;
@@ -30,12 +189,17 @@ nav {
   position: sticky;
   top: 0;
   background-color: var(--primary-color);
-  color: var(--white-color);
+  color: var(--text-color);
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-weight: bold;
 }
 
 .topnav {
   display: flex;
-  gap: 20px;
+  gap: 10px; /* Reduce gap to move elements closer */
   align-items: center;
 }
 
@@ -67,12 +231,80 @@ nav {
   padding: 2px;
 }
 
+/* Darkmode */
+.darkmode-toggle {
+  display: flex;
+  align-items: center;
+  margin-right: 10px; /* Add margin to move toggle closer to login */
+}
+
+/* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #b4b4b7;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: #333;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: var(--secondary-color);
+}
+
+input:focus + .slider {
+  box-shadow: var(--secondary-color);
+}
+
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 20px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
 /* Footer CSS */
 footer {
   min-height: 100px;
-  background-color: var(--background-color);
+  background-color: var(
+    --footer-color
+  ); /* Use the same background color as the navbar */
   padding: 80px 20px;
-  color: var(--white-color);
+  color: var(--text-color); /* Use the same text color as the navbar */
   display: flex;
   justify-content: space-between;
 }
@@ -88,4 +320,42 @@ footer {
 
 .footer-logo {
   height: 100px;
+}
+
+/* productCard */
+
+.card-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+}
+
+.card-tag {
+  position: absolute;
+  background-color: #b8b8b8;
+  color: black;
+  font-size: 12px;
+  margin: 10px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+/* Additional CSS for completeness */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
 }
