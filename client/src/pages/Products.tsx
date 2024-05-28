@@ -1,11 +1,16 @@
-import { useParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router-dom';
+import SortByCategories from '../components/SortByCategories';
 
 function Products() {
-  const { gender, category } = useParams();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const gender = searchParams.get('gender');
+
+  console.log(gender)
 
   return (
     <div>
-      <p>Products in {gender} and {category}</p>
+      <p>{gender}</p>
+      <SortByCategories gender={gender}/>
     </div>
   );
 }
