@@ -8,7 +8,7 @@ function Products() {
 
   // Fetches products from server
   useEffect(() => {
-    fetch('http://localhost:3000/products', {
+    fetch('http://localhost:3000/products/Male', {
       method: 'GET',
       headers: {'Content-Type': 'application/json;charset=utf-8'}
     })
