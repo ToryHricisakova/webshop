@@ -8,16 +8,16 @@ export const handleLogout = () => {
 };
 
 export const WelcomeMessage: React.FC = () => {
-  const [username, setUsername] = useState<string | null>(null);
+  const [firstName, setUsername] = useState<string | null>(null);
 
   useEffect(() => {
-    const storedUsername = localStorage.getItem('username');
-    setUsername(storedUsername);
+    const storedFirstname = localStorage.getItem('firstName');
+    setUsername(storedFirstname);
   }, []);
 
   return (
     <div>
-      {username ? <h2>Welcome Back, {username}</h2> : <h2>Welcome</h2>}
+      {firstName ? <h2>Welcome Back, {firstName}</h2> : <h2>Welcome</h2>}
     </div>
   );
 };
