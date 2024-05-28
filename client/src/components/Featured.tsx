@@ -8,7 +8,7 @@ function Featured() {
 
   // Fetches products from server
   useEffect(() => {
-    fetch('http://localhost:3000/categories/0/products', { // Featured products is category 0
+    fetch('http://localhost:3000/products/categories/0', { // Featured products is category 0
       method: 'GET',
       headers: {'Content-Type': 'application/json;charset=utf-8'}
     })
