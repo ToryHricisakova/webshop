@@ -21,8 +21,8 @@ function NavigationBar() {
         </Link>
       </div>
       <div className="topnav">
-        <Link to="/products/men">Men</Link>
-        <Link to="/products/women">Women</Link>
+        <Link to="/products?gender=Male">Men</Link>
+        <Link to="/products?gender=Female">Women</Link>
       </div>
       <div className="topnav">
         <div className="topnav-user">

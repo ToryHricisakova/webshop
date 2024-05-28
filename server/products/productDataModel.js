@@ -104,18 +104,15 @@ export async function getProductsByCategoryId(id) {
     return products;
 }
 
-
 export async function getGenderProducts(gender) {
     let dataArray = await getAll();
     let relations = dataArray.genderProducts.filter(relation => relation.gender === gender);
-    
+
     let products = []
     for (const relation of relations) {
-        console.log(relation);
-        products.push(await getProductById(relation.id));
+        products.push(await getProductById(relation.productId));
     }
     return products;
-
 }
 
 export async function getCategoriesByGender(gender) {
@@ -123,4 +120,21 @@ export async function getCategoriesByGender(gender) {
     let categories = dataArray.categories.filter(relation => relation.gender === gender);
 
     return categories;
+}
+
+export async function getGenderCategoryProducts(gender, categoryId) {
+    let dataArray = await getAll();
+    let genderRelations = dataArray.genderProducts.filter(relation => relation.gender === gender);
+    let categoryRelations = dataArray.productCategories.filter(relation => relation.categoryId === categoryId);
+
+    let productIds = genderRelations
+        .map(relation => relation.productId)
+        .filter(productId => categoryRelations.some(relation => relation.productId === productId));
+
+    let products = [];
+    for (const productId of productIds) {
+        let product = await getProductById(productId);
+        products.push(product);
+    }
+    return products;
 }
