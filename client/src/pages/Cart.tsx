@@ -1,12 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { Product } from '../types/Product';
 import { CartForm, CartItems } from '../components/CartComponents';
+import { useCartNumber } from "../components/CartContext";
 
 const Cart: React.FC = () => {
   // State hooks for cart items and loading status
   const [items, setItems] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
   const userId: number = parseInt(localStorage.getItem('userId') || '0');
+  const { updateCartNumber } = useCartNumber();
 
   // useEffect hook to fetch cart items on component mount
   useEffect(() => {
@@ -27,6 +29,11 @@ const Cart: React.FC = () => {
 
     fetchCartItems(); // Call the fetch function
   }, [userId]); // Dependency array to re-run effect if userId changes
+
+  // Effect to update cart number whenever items change
+  useEffect(() => {
+    updateCartNumber();
+  }, [items, updateCartNumber]);
 
   // Function to delete a cart item
   const deleteCartItem = async (productId: number) => {
