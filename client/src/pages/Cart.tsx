@@ -1,14 +1,12 @@
-
 import React, { useEffect, useState } from 'react';
 import { Product } from '../types/Product';
 import { CartForm, CartItems } from '../components/CartComponents';
 
-// Define: main Cart component
 const Cart: React.FC = () => {
   // State hooks for cart items and loading status
   const [items, setItems] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
-  const userId = 1; // Static user ID for testing
+  const userId: number = parseInt(localStorage.getItem('userId') || '0');
 
   // useEffect hook to fetch cart items on component mount
   useEffect(() => {

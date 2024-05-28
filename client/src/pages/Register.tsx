@@ -21,11 +21,29 @@ const Register: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // Save the username to local storage
-    localStorage.setItem('username', formData.username);
-    // Redirect to home page
-    navigate('/');
-    window.location.reload();
+
+    let userId: string = "";
+
+    fetch('http://localhost:3000/users', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(formData)
+    })
+      .then(response => {
+        if (!response.ok) {
+          throw new Error('Network response was not ok');
+        }
+        return response.json();
+      })
+      .then(data => {
+        localStorage.setItem("userId", data);
+        navigate('/');
+      })
+      .catch(error => {
+        console.error('There has been a problem with your fetch operation:', error);
+      });
   };
 
   return (

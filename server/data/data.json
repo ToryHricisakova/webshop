@@ -337,6 +337,24 @@
             "name": "Bob Tester",
             "email": "bob@tester.com",
             "password": "bob123"
+        },
+        {
+            "id": 2,
+            "username": "de",
+            "email": "nib@rfbb.dk",
+            "password": "ed"
+        },
+        {
+            "id": 3,
+            "username": "we",
+            "email": "niklas@bentzen.it",
+            "password": "we"
+        },
+        {
+            "id": 4,
+            "username": "erf",
+            "email": "niklas@bentzen.it",
+            "password": "rf"
         }
     ],
     "cart": [
@@ -435,6 +453,14 @@
         {
             "productId": 1,
             "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 4
+        },
+        {
+            "productId": 10,
+            "userId": 4
         }
     ]
 }

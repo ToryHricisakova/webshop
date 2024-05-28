@@ -5,6 +5,7 @@ import Home from "./pages/Home.tsx";
 import Cart from "./pages/Cart.tsx";
 import Products from "./pages/Products.tsx";
 import Product from "./pages/Product.tsx";
+import Register from "./pages/Register.tsx";
 import { CartNumberProvider } from "./components/CartContext"
 
 
@@ -19,6 +20,7 @@ function App() {
               <Route path="/cart" element={<Cart />} />
               <Route path="/products" element={<Products />} />
               <Route path="/product/:product" element={<Product />} />
+              <Route path="/register" element={<Register />} />
             </Route>
           </Routes>
         </BrowserRouter>
