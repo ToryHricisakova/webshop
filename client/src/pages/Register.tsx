@@ -22,8 +22,6 @@ const Register: React.FC = () => {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    let userId: string = "";
-
     fetch('http://localhost:3000/users', {
       method: 'POST',
       headers: {
