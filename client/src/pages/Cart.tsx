@@ -5,7 +5,7 @@ import { CartForm, CartItems } from '../components/CartComponents'; // Adjusted 
 const Cart: React.FC = () => {
   const [items, setItems] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
-  const userId = 1; // Hardcoded user ID for testing
+  const userId = 1; // user ID for testing
 
   useEffect(() => {
     const fetchCartItems = async () => {
