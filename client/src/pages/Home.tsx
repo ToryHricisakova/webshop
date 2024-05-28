@@ -1,8 +1,8 @@
-import Products from "../components/Products.tsx"
+import Featured from "../components/Featured.tsx"
 
 function Home() {
   return (
-    <><Products /></>
+    <><Featured /></>
   )
 }
 

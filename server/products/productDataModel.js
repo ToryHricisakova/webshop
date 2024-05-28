@@ -104,6 +104,7 @@ export async function getProductsByCategoryId(id) {
     return products;
 }
 
+
 export async function getGenderProducts(gender) {
     let dataArray = await getAll();
     let relations = dataArray.genderProducts.filter(relation => relation.gender === gender);
@@ -115,4 +116,11 @@ export async function getGenderProducts(gender) {
     }
     return products;
 
+}
+
+export async function getCategoriesByGender(gender) {
+    let dataArray = await getAll();
+    let categories = dataArray.categories.filter(relation => relation.gender === gender);
+
+    return categories;
 }

@@ -87,11 +87,18 @@ export async function getCategoryProducts(req, res) {
     }
 }
 
+
 export async function getGenderProducts(req, res) {
     try {
         let gender = parseInt(req.params.gender)
         let genderProducts = await productDataModel.getGenderProducts(gender);
         res.json(genderProducts);
+      
+export async function getGenderCategories(req, res) {
+    try {
+        let gender = req.params.gender
+        let products = await productDataModel.getCategoriesByGender(gender)
+        res.json(products)
     } catch (error) {
         // res.statusMessage=
         res.status(400).send(error.message);
