@@ -26,6 +26,8 @@ productDataRouter.get("/products", getAllProducts);
 productDataRouter.post("/products", postProduct);
 productDataRouter.get("/products/:id", getProduct);
 productDataRouter.delete("/products/:id", deleteProduct);
+productDataRouter.get("/products/:gender", getGenderProducts);
+
 
 // categories route handlers
 productDataRouter.get("/categories", getAllCategories);

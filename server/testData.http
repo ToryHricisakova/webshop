@@ -77,4 +77,8 @@ GET http://localhost:3000/products/gender/Male HTTP/1.1
 
 ###
 // get products from gender
-GET http://localhost:3000/products/gender/Male/categories/1 HTTP/1.1
+GET http://localhost:3000/products/Male HTTP/1.1
+
+###
+// get categories from gender
+GET http://localhost:3000/categories/Male HTTP/1.1
