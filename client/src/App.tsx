@@ -7,6 +7,7 @@ import Products from "./pages/Products.tsx";
 import Product from "./pages/Product.tsx";
 import { CartNumberProvider } from "./components/CartContext"
 
+
 function App() {
   return (
     <>
