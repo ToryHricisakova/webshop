@@ -1,5 +1,5 @@
 import { getAll, save } from '../utilityFunctions/utilityFunctions.js';
-
+import { getProductById } from '../products/productDataModel.js';
 
 export async function getCartByUserId(id) {
     let dataArray = await getAll();

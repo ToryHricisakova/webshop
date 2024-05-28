@@ -1,11 +1,19 @@
-import { useParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router-dom';
+import SortByCategories from '../components/SortByCategories';
+import ProductsFilter from '../components/Products'
 
 function Products() {
-  const { gender, category } = useParams();
+  const [searchParams] = useSearchParams();
+  const gender = searchParams.get('gender');
+  const categoryIdParam: string | null = searchParams.get('cat');
+  const categoryId: number | null = categoryIdParam !== null ? Number(categoryIdParam) : null;
+
 
   return (
     <div>
-      <p>Products in {gender} and {category}</p>
+      <h1>{gender}</h1>
+      <SortByCategories gender={gender}/>
+      <ProductsFilter gender={gender} categoryId={categoryId}  />
     </div>
   );
 }

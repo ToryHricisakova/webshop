@@ -5,143 +5,199 @@
             "name": "Classic Fit",
             "description": "Classic fit (regular). The sizes are standard.",
             "price": 199,
-            "imagePath": "ProductItems/Men/mp1.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp1.png"
         },
         {
             "id": 2,
             "name": "Box Fit Light",
             "description": "'over-size' T-shirt with short sleeves, crew neck and drop shoulders in light, soft cotton in an oversized fit. Made in a lightweight material and a new and improved collar.",
             "price": 299,
-            "imagePath": "ProductItems/Men/mp2.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp2.png"
         },
         {
             "id": 3,
             "name": "Long Sleeve",
             "description": "T-shirt with long sleeves and crew neck in heavy and soft cotton in a classic fit.",
             "price": 349,
-            "imagePath": "ProductItems/Men/mp3.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp3.png"
         },
         {
             "id": 4,
             "name": "Crewneck",
             "description": "Crewneck with long sleeves and round neck in thick and soft cotton.",
             "price": 599,
-            "imagePath": "ProductItems/Men/mp4.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp4.png"
         },
         {
             "id": 5,
             "name": "Hoodie",
             "description": "Hoodie with long sleeves and crew neck, made in comfortable organic cotton. Made in our classic fit shape.",
             "price": 699,
-            "imagePath": "ProductItems/Men/mp5.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp5.png"
         },
         {
             "id": 6,
             "name": "Hoodie Oversize",
             "description": "Hoodie with long sleeves, crew neck and hood in thick and soft cotton with an oversized fit.",
             "price": 749,
-            "imagePath": "ProductItems/Men/mp6.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp6.png"
         },
         {
             "id": 7,
             "name": "Blue Jeans",
             "description": "Timeless denim classics: Explore our collection of stylish blue jeans, perfect for every occasion.",
             "price": 699,
-            "imagePath": "ProductItems/Men/mp7.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp7.png"
         },
         {
             "id": 8,
             "name": "Straight Fit",
             "description": "Elevate your wardrobe with our Straight Fit Jeans, combining comfort and style effortlessly.",
             "price": 699,
-            "imagePath": "ProductItems/Men/mp8.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp8.png"
         },
         {
             "id": 9,
             "name": "Skinny Jeans",
             "description": "Discover sleek sophistication with our Skinny Jeans, tailored for a flawless fit and endless versatility.",
             "price": 599,
-            "imagePath": "ProductItems/Men/mp9.png",
-            "gender": "Male"
+            "imagePath": "./src/assets/mp9.png"
         },
         {
             "id": 10,
             "name": "TEXTURED JACQUARD DRESS",
             "description": "Short sleeveless dress with a round neck. Textured fabric detail. Waist with frayed trims. Invisible back zip fastening.",
             "price": 319,
-            "imagePath": "ProductItems/Women/wp1.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp1.png"
         },
         {
             "id": 11,
             "name": "RIBBED FITTED DRESS WITH GATHERED DETAIL",
             "description": "Fitted round neck dress with short sleeves. Gathered detail at the waist.",
             "price": 159,
-            "imagePath": "ProductItems/Women/wp2.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp2.png"
         },
         {
             "id": 12,
             "name": "TRF DENIM DRESS",
             "description": "Short sleeveless dress with a round neckline. Front slit and metal zip. Contrast seam detail. Zip fastening on the back.",
             "price": 299,
-            "imagePath": "ProductItems/Women/wp3.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp3.png"
         },
         {
             "id": 13,
             "name": "HIGH NECK KNIT SWEATER",
             "description": "Long sleeve high neck sweater with ribbed trims.",
             "price": 299,
-            "imagePath": "ProductItems/Women/wp4.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp4.png"
         },
         {
             "id": 14,
             "name": "KNIT SWEATER WITH TRIMS",
             "description": "High neck sweater with long sleeves. Featuring contrast trims.",
             "price": 299,
-            "imagePath": "ProductItems/Women/wp5.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp5.png"
         },
         {
             "id": 15,
             "name": "SOFT SWEATER",
             "description": "Soft-touch sweater with a contrast ribbed round neck, long sleeves and seamless trims.",
             "price": 179,
-            "imagePath": "ProductItems/Women/wp6.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp6.png"
         },
         {
             "id": 16,
             "name": "OPEN KNIT TOP",
             "description": "Top with a round neck and long sleeves. Open knit fabric detail.",
             "price": 159,
-            "imagePath": "ProductItems/Women/wp7.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp7.png"
         },
         {
             "id": 17,
             "name": "ASYMMETRIC TOP WITH GATHERED DETAIL",
             "description": "Top with asymmetric neckline and sleeves. Gathered detail on the sides with slim fit.",
             "price": 129,
-            "imagePath": "ProductItems/Women/wp8.png",
-            "gender": "Female"
+            "imagePath": "./src/assets/wp8.png"
         },
         {
             "id": 18,
             "name": "TULLE PRINT TOP WITH RUFFLES",
             "description": "Sleeveless top with a round neck and ruffle details. Draped fabric on the sides. Matching lining. Fastens at the bottom with snap-buttons.",
             "price": 229,
-            "imagePath": "ProductItems/Women/wp9.png",
+            "imagePath": "./src/assets/wp9.png"
+        }
+    ],
+    "genderProducts": [
+        {
+            "productId": 1,
+            "gender": "Male"
+        },
+        {
+            "productId": 2,
+            "gender": "Male"
+        },
+        {
+            "productId": 3,
+            "gender": "Male"
+        },
+        {
+            "productId": 4,
+            "gender": "Male"
+        },
+        {
+            "productId": 5,
+            "gender": "Male"
+        },
+        {
+            "productId": 6,
+            "gender": "Male"
+        },
+        {
+            "productId": 7,
+            "gender": "Male"
+        },
+        {
+            "productId": 8,
+            "gender": "Male"
+        },
+        {
+            "productId": 9,
+            "gender": "Male"
+        },
+        {
+            "productId": 10,
+            "gender": "Female"
+        },
+        {
+            "productId": 11,
+            "gender": "Female"
+        },
+        {
+            "productId": 12,
+            "gender": "Female"
+        },
+        {
+            "productId": 13,
+            "gender": "Female"
+        },
+        {
+            "productId": 14,
+            "gender": "Female"
+        },
+        {
+            "productId": 15,
+            "gender": "Female"
+        },
+        {
+            "productId": 16,
+            "gender": "Female"
+        },
+        {
+            "productId": 17,
+            "gender": "Female"
+        },
+        {
+            "productId": 18,
             "gender": "Female"
         }
     ],
@@ -177,30 +233,30 @@
             "gender": "Female"
         },
         {
-            "id": 7,
+            "id": 0,
             "name": "Featured"
         }
     ],
     "productCategories": [
         {
             "productId": 1,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 10,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 2,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 9,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 8,
-            "categoryId": 7
+            "categoryId": 0
         },
         {
             "productId": 1,
@@ -291,6 +347,94 @@
         {
             "productId": 3,
             "userId": 0
+        },
+        {
+            "productId": 2,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 2,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 0
+        },
+        {
+            "productId": 1,
+            "userId": 1
         }
     ]
 }
