@@ -87,10 +87,33 @@ export async function getCategoryProducts(req, res) {
     }
 }
 
+export async function getGenderProducts(req, res) {
+    try {
+        let gender = req.params.gender;
+        let products = await productDataModel.getGenderProducts(gender);
+        res.json(products);
+    } catch (error) {
+        // res.statusMessage=
+        res.status(400).send(error.message);
+    }
+}
+
 export async function getGenderCategories(req, res) {
     try {
         let gender = req.params.gender
-        let products = await productDataModel.getCategoriesByGender(gender)
+        let categories = await productDataModel.getCategoriesByGender(gender)
+        res.json(categories)
+    } catch (error) {
+        // res.statusMessage=
+        res.status(400).send(error.message);
+    }
+}
+
+export async function getGenderCategoryProducts(req, res) {
+    try {
+        let gender = req.params.gender
+        let categoryId = parseInt(req.params.id)
+        let products = await productDataModel.getGenderCategoryProducts(gender, categoryId);
         res.json(products)
     } catch (error) {
         // res.statusMessage=

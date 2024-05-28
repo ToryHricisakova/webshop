@@ -13,10 +13,10 @@ function Layout() {
 
       <footer>
         <div className="footer-nav">
-          <Link to="/products/men">Men</Link>
+          <Link to="/products?gender=Male">Men</Link>
           <div className="indent">
           </div>
-          <Link to="/products/women">Women</Link>
+          <Link to="/products?gender=Female">Women</Link>
           <div className="indent">
           </div>
         </div>
