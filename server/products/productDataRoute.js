@@ -31,7 +31,7 @@ productDataRouter.get("/products/:gender", getGenderProducts);
 
 // categories route handlers
 productDataRouter.get("/categories", getAllCategories);
-productDataRouter.get("/categories/:gender", getGenderCategories);
+productDataRouter.get("/categories/gender/:gender", getGenderCategories);
 productDataRouter.get("/categories/:id", getCategory);
 
 // productCategories route handlers

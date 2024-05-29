@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import { Product } from '../types/Product';
 import { CartForm, CartItems } from '../components/CartComponents';
 import { useCartNumber } from "../components/CartContext";
-import CartMessage from '../components/CartMessage';
 
 const Cart: React.FC = () => {
   const [items, setItems] = useState<Product[]>([]);
@@ -60,12 +59,14 @@ const Cart: React.FC = () => {
 
   return (
     <div>
+
       <div className="cart container">
         <CartItems
-          items={items}
-          deleteCartItem={deleteCartItem}
-          totalPrice={calculateTotalPrice()}
+            items={items}
+            deleteCartItem={deleteCartItem}
+            totalPrice={calculateTotalPrice()}
         />
+
         <CartForm />
       </div>
     </div>

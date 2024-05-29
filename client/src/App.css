@@ -6,6 +6,7 @@
   --text-color: black; /* Text color for light mode */
   --white-color: #fff; /* White color */
   --footer-color: #333;
+  --footer-text-color: white;
 }
 
 [data-theme="dark"] {
@@ -14,6 +15,7 @@
   --background-color: #838282; /* Background color for dark mode */
   --text-color: white; /* Text color for dark mode */
   --footer-color: black;
+  --footer-text-color: white;
 }
 
 [data-theme="light"] {
@@ -22,6 +24,7 @@
   --background-color: white; /* Background color for light mode */
   --text-color: black; /* Text color for light mode */
   --footer-color: #333;
+  --footer-text-color: white;
 }
 
 /* General Styles */
@@ -201,7 +204,7 @@ nav {
 
 .topnav {
   display: flex;
-  gap: 10px; /* Reduce gap to move elements closer */
+  gap: 20px; /* Reduce gap to move elements closer */
   align-items: center;
 }
 
@@ -214,11 +217,24 @@ nav {
   position: relative;
 }
 
-.topnav-link {
-  stroke: var(--text-color);
-} .topnav-link:hover {
-  stroke: var(--secondary-color);
-}
+.topnav-cart svg {
+  color: var(--text-color);
+  transition: .3s;
+} .topnav-cart:hover svg {
+    color: var(--secondary-color);
+  }
+
+
+.topnav-button {
+  color: var(--text-color);
+  background: none;
+  border: none;
+  padding: 10px;
+  transition: 0.3s;
+}.topnav-button:hover {
+  color: var(--secondary-color);
+   border: none;
+ }
 
 .cart-icon {
   width: 20px;
@@ -313,16 +329,17 @@ footer {
   min-height: 100px;
   background-color: var(
     --footer-color
-  ); /* Use the same background color as the navbar */
+  );
   padding: 80px 20px;
-  color: var(--text-color); /* Use the same text color as the navbar */
+  color: var(--footer-text-color);
   display: flex;
   justify-content: space-between;
 }
 
 .footer-nav {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap: 40px;
 }
 
 .footer-right {
@@ -332,6 +349,17 @@ footer {
 .footer-logo {
   height: 100px;
 }
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-link {
+  color: var(--footer-text-color);
+} .footer-link:hover {
+  color: var(--secondary-color);
+  }
 
 /* Card styling */
 .card-deck {
@@ -547,7 +575,7 @@ footer {
 }
 
 .form-content {
-  padding: 20px;
+  padding: 0 20px;
 }
 
 .form div {

@@ -8,7 +8,7 @@ function SortByCategories({ gender, categoryId }: { gender: string | null, categ
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/categories/${gender}`, {
+    fetch(`http://localhost:3000/categories/gender/${gender}`, {
       method: 'GET',
       headers: {'Content-Type': 'application/json;charset=utf-8'}
     })
@@ -19,7 +19,6 @@ function SortByCategories({ gender, categoryId }: { gender: string | null, categ
         return response.json();
       })
       .then(data => {
-        console.log(data)
         setCategories(data)
       })
       .catch(error => {

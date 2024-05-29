@@ -21,7 +21,6 @@ function ProductCard({ product }: { product: Product }) {
       .then(data => {
         const isFeatured = data.some((category: { id: number; }) => category.id === 0);
         setFeatured(isFeatured);
-        console.log(product.name, isFeatured);
       })
       .catch(error => {
         setError(error.message);

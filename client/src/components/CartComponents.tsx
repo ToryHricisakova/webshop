@@ -1,5 +1,6 @@
 import React from 'react';
 import { Product } from '../types/Product';
+import CartMessage from '../components/CartMessage';
 
 export const CartForm: React.FC = () => {
   return (
@@ -57,7 +58,7 @@ export const CartForm: React.FC = () => {
           <input type="text" id="cvv" name="cvv" placeholder="352" className="form-control"/>
         </div>
       </div>
-      <button>Buy now</button>
+      <button disabled>Buy now</button>
     </form>
   );
 };
@@ -71,9 +72,8 @@ interface CartItemsProps {
 export const CartItems: React.FC<CartItemsProps> = ({ items, deleteCartItem, totalPrice }) => {
   return (
     <div className="container">
-      <h2>
-        Your basket <span className="price" id="cartItemCount">({items.length} items)</span>
-      </h2>
+      <CartMessage/>
+      <span className="price" id="cartItemCount">{items.length} items</span>
       <div className="cart-items">
         {items.length > 0 ? (
           items.map((item) => (

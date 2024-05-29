@@ -334,7 +334,8 @@
     "users": [
         {
             "id": 1,
-            "name": "Bob Tester",
+            "firstName": "Bob",
+            "lastName": "Tester",
             "email": "bob@tester.com",
             "password": "bob123"
         },
@@ -355,97 +356,51 @@
             "username": "erf",
             "email": "niklas@bentzen.it",
             "password": "rf"
+        },
+        {
+            "id": 5,
+            "firstName": "Niklas",
+            "lastName": "Bentzen",
+            "email": "niklas@bentzen.it",
+            "password": "12345678Ad."
+        },
+        {
+            "id": 6,
+            "firstName": "Niklas",
+            "lastName": "Bentzen",
+            "email": "niklas@bentzen.it",
+            "password": "123456789Kl."
+        },
+        {
+            "id": 7,
+            "firstName": "de",
+            "lastName": "dew",
+            "email": "niklas@bentzen.it",
+            "password": "123456789.Kl"
+        },
+        {
+            "id": 8,
+            "firstName": "Niklas",
+            "lastName": "Bentzen",
+            "email": "nikls@bemt.dk",
+            "password": "123456789Kl."
+        },
+        {
+            "id": 9,
+            "firstName": "njke",
+            "lastName": "lekdm",
+            "email": "Nikals@bent.dk",
+            "password": "123456789klL."
+        },
+        {
+            "id": 10,
+            "firstName": "sidste",
+            "lastName": "test",
+            "email": "db@fk.dk",
+            "password": "123456789.dK"
         }
     ],
     "cart": [
-        {
-            "productId": 3,
-            "userId": 0
-        },
-        {
-            "productId": 2,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 2,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 1
-        },
         {
             "productId": 2,
             "userId": 4
@@ -465,6 +420,30 @@
         {
             "productId": 4,
             "userId": 4
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 1,
+            "userId": 1
+        },
+        {
+            "productId": 10,
+            "userId": 1
+        },
+        {
+            "productId": 10,
+            "userId": 1
+        },
+        {
+            "productId": 2,
+            "userId": 1
         }
     ]
 }
