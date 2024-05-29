@@ -34,7 +34,7 @@ function AddToCartButton({ productId } : {productId: number}) {
   };
 
   return (
-    <button onClick={ pressed }>Add to cart</button>
+    <button className="card-button" onClick={ pressed }>Add to cart</button>
   );
 }
 

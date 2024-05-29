@@ -4,8 +4,13 @@ import WelcomeMessage from '../components/WelcomeMessage.tsx';
 
 function Home() {
   return (
-    <><><WelcomeMessage /></><Featured /></>
-    
+    <>
+      <div className="container">
+        <WelcomeMessage />
+        <h1>Featured</h1>
+        <div className="card-deck"><Featured /></div>
+      </div>
+    </>
   )
 }
 

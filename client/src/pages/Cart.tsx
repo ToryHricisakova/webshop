@@ -60,14 +60,13 @@ const Cart: React.FC = () => {
 
   return (
     <div>
-      <div className="cartRow row">
-        <CartForm />
-        <CartMessage/>
-        <CartItems 
-          items={items} 
-          deleteCartItem={deleteCartItem} 
-          totalPrice={calculateTotalPrice()} 
+      <div className="cart container">
+        <CartItems
+          items={items}
+          deleteCartItem={deleteCartItem}
+          totalPrice={calculateTotalPrice()}
         />
+        <CartForm />
       </div>
     </div>
   );

@@ -61,29 +61,31 @@ const Register: React.FC = () => {
   };
 
   return (
-    <div className="register-container">
+    <div className="register">
       <h2>Register</h2>
-      <form className="register-form" onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="firstName">First Name:</label>
-          <input
-            type="text"
-            id="firstName"
-            name="firstName"
-            value={formData.firstName}
-            onChange={handleChange}
-          />
-        </div>
-        <div>
-          <label htmlFor="lastName">Last Name:</label>
-          <input
-            type="text"
-            id="lastName"
-            name="lastName"
-            value={formData.lastName}
-            onChange={handleChange}
-            required
-          />
+      <form className="form" onSubmit={handleSubmit}>
+        <div className="form-content">
+        <div className="line">
+          <div>
+            <label htmlFor="firstName">First name:</label>
+            <input
+              type="text"
+              id="firstName"
+              name="firstName"
+              value={formData.firstName}
+              onChange={handleChange}
+            />
+          </div>
+          <div>
+            <label htmlFor="lastName">Last name:</label>
+            <input
+              type="text"
+              id="lastName"
+              name="lastName"
+              value={formData.lastName}
+              onChange={handleChange}
+            />
+          </div>
         </div>
         <div>
           <label htmlFor="email">Email:</label>
@@ -105,13 +107,7 @@ const Register: React.FC = () => {
             onChange={handleChange}
           />
         </div>
-        {errors.length > 0 && (
-          <div className="error-messages">
-          {errors.map((error, index) => (
-            <p key={index} className="error">{error}</p>
-          ))}
-          </div>
-        )}
+        </div>
         <button type="submit">Register</button>
         <button type="button" onClick={() => navigate('/')}>Cancel</button>
       </form>

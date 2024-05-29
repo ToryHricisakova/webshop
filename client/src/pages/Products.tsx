@@ -11,10 +11,10 @@ function Products() {
 
 
   return (
-    <div>
+    <div className="container">
       <h1>{gender}</h1>
-      <SortByCategories gender={gender}/>
-      <ProductsFilter gender={gender} categoryId={categoryId}  />
+      <SortByCategories gender={gender} categoryId={categoryId}/>
+      <div className="card-deck"><ProductsFilter gender={gender} categoryId={categoryId} /></div>
     </div>
   );
 }
