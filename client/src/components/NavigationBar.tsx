@@ -1,16 +1,28 @@
 import { Link } from "react-router-dom";
 import logo from "../assets/itu-logo.svg";
 import DarkMode from "./DarkMode.tsx";
-import {useEffect } from 'react'
+import {useEffect, useState } from 'react'
 import { useCartNumber } from './CartContext';
+import { handleLogout } from "./WelcomeMessage.tsx";
 
 function NavigationBar() {
   const { cartNumber, updateCartNumber } = useCartNumber();
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   // Initial fetch when component mounts
   useEffect(() => {
     updateCartNumber();
   }, [updateCartNumber]);
+
+  useEffect(() => {
+    const storedFirstName = localStorage.getItem('firstName');
+    setIsLoggedIn(!!storedFirstName);
+  }, []);
+
+  const onLogout = () => {
+    handleLogout();
+    setIsLoggedIn(false);
+  };
 
 
   return (
@@ -27,9 +39,12 @@ function NavigationBar() {
       </div>
       <div className="topnav">
         <DarkMode />
-        <div className="topnav-user">
-          <Link to="/register">Login</Link>
-        </div>
+        <div className="topnav-user-login">
+          {!isLoggedIn && <Link to="/register">Login</Link>}
+          </div>
+        <div className="topnav-user-logout">
+          {isLoggedIn && <button onClick={onLogout}>Logout</button>}
+          </div>
         <div className="topnav-cart">
           <Link to="/cart">
             <svg

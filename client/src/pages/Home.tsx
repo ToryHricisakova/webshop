@@ -1,8 +1,11 @@
 import Featured from "../components/Featured.tsx"
+import WelcomeMessage from '../components/WelcomeMessage.tsx';
+
 
 function Home() {
   return (
-    <><Featured /></>
+    <><><WelcomeMessage /></><Featured /></>
+    
   )
 }
 
