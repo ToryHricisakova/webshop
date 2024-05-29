@@ -14,12 +14,10 @@ export default function DarkMode() {
   return (
     <div className="wrapper">
       <label className="switch">
-        <input type="checkbox" onChange={switchTheme} />
+        <input type="checkbox" onChange={switchTheme} id="darkmode-toggle" />
         <span className="slider round">
-          <label className="dark_mode_label" htmlFor="darkmode-toggle">
-            <img src={sun} alt="sun" className="sun" />
-            <img src={moon} alt="moon" className="moon" />
-          </label>
+          <img src={sun} alt="sun" className="sun" />
+          <img src={moon} alt="moon" className="moon" />
         </span>
       </label>
     </div>

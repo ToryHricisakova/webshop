@@ -254,19 +254,19 @@ nav {
 .darkmode-toggle {
   display: flex;
   align-items: center;
-  margin-right: 10px; /* Add margin to move toggle closer to login */
+  margin-right: 15px; /* Add margin to move toggle closer to login */
 }
 
 /* The switch - the box around the slider */
 .switch {
   position: relative;
   display: inline-block;
-  width: 60px; /* Adjusted to the original size */
-  height: 34px; /* Adjusted to the original size */
+  width: 50px; /* Adjusted to the new size */
+  height: 25px; /* Adjusted to the new size */
   background: #ebebeb;
-  border-radius: 34px;
-  box-shadow: inset 0px 5px 15px rgba(0, 0, 0, 0.4),
-    inset 0px -5px 15px rgba(255, 255, 255, 0.4);
+  border-radius: 25px; /* Adjusted to match the new height */
+  box-shadow: inset 0px 3px 10px rgba(0, 0, 0, 0.4),
+    inset 0px -3px 10px rgba(255, 255, 255, 0.4);
   cursor: pointer;
   transition: 0.3s;
 }
@@ -288,19 +288,19 @@ nav {
   bottom: 0;
   background-color: #b4b4b7;
   transition: 0.4s;
-  border-radius: 34px;
+  border-radius: 25px; /* Adjusted to match the new height */
 }
 
 .slider:before {
   position: absolute;
   content: "";
-  height: 26px; /* Adjusted to the original size */
-  width: 26px; /* Adjusted to the original size */
-  left: 4px;
-  bottom: 4px;
+  height: 21px; /* Adjusted to fit the new size */
+  width: 21px; /* Adjusted to fit the new size */
+  left: 2px; /* Adjusted to fit the new size */
+  bottom: 2px; /* Adjusted to fit the new size */
   background: linear-gradient(180deg, #ffcc89, #d8860b);
   border-radius: 50%;
-  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.2);
   transition: 0.4s;
 }
 
@@ -309,44 +309,42 @@ input:checked + .slider {
 }
 
 input:checked + .slider:before {
-  left: 30px; /* Adjusted to the original size */
+  left: 27px; /* Adjusted to fit the new size */
   background: linear-gradient(180deg, #777, #3a3a3a);
 }
 
 .switch:active .slider:before {
-  width: 34px; /* Adjusted to the original size */
+  width: 25px; /* Adjusted to fit the new size */
 }
 
 /* Add sun and moon icons */
 .slider img {
   position: absolute;
-  width: 16px; /* Adjusted to fit the switch */
-  height: 16px; /* Adjusted to fit the switch */
-  top: 9px; /* Centered vertically */
+  width: 16px; /* Adjusted to fit the new size */
+  height: 16px; /* Adjusted to fit the new size */
+  top: 4.5px; /* Centered vertically */
   transition: fill 0.3s;
 }
 
 .slider img.sun {
-  left: 8px; /* Positioned inside the switch */
-  fill: #fff;
+  left: 4px; /* Positioned inside the switch */
 }
 
 .slider img.moon {
-  right: 8px; /* Positioned inside the switch */
+  right: 4px; /* Positioned inside the switch */
+}
+
+input:checked + .slider img.sun {
   fill: #7e7e7e;
 }
 
-input:checked + .slider svg.sun {
-  fill: #7e7e7e;
-}
-
-input:checked + .slider svg.moon {
+input:checked + .slider img.moon {
   fill: #fff;
 }
 
 /* Rounded sliders */
 .slider.round {
-  border-radius: 20px;
+  border-radius: 12.5px; /* Adjusted to match the new height */
 }
 
 .slider.round:before {
