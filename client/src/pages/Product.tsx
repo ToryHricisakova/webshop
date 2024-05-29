@@ -8,8 +8,6 @@ const ProductPage: React.FC = () => {
   const [product, setProduct] = useState<Product | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  console.log(productId)
-
   useEffect(() => {
     fetch(`http://localhost:3000/products/${productId}`)
       .then(response => {
