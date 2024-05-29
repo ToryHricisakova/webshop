@@ -519,7 +519,7 @@ footer {
 .cart-delete-button {
   background: none;
   border: none;
-  height: 20px;
+  height: 50px;
   align-self: center;
 } .cart-delete-button:hover {
   text-decoration: underline;

@@ -331,6 +331,35 @@
             "categoryId": 6
         }
     ],
-    "users": [],
-    "cart": []
+    "users": [
+        {
+            "id": 1,
+            "firstName": "Viktoria",
+            "lastName": "Hricisakova",
+            "email": "vh@gmail.com",
+            "password": "Vhbsxhw38fcnjhd87\\\\}"
+        }
+    ],
+    "cart": [
+        {
+            "productId": 8,
+            "userId": 0
+        },
+        {
+            "productId": 7,
+            "userId": 0
+        },
+        {
+            "productId": 3,
+            "userId": 1
+        },
+        {
+            "productId": 11,
+            "userId": 1
+        },
+        {
+            "productId": 13,
+            "userId": 1
+        }
+    ]
 }
