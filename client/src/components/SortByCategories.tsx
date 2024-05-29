@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Category } from '../types/Category'
 
-function SortByCategories({ gender }: { gender: string | null }) {
+function SortByCategories({ gender, categoryId }: { gender: string | null, categoryId: number | null }) {
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -31,10 +31,12 @@ function SortByCategories({ gender }: { gender: string | null }) {
 
   return (
     <>
-      <Link to={`/products?gender=${gender}`}>Any</Link>
+      <div className="filter">
+        <Link className={`filter-button ${categoryId === null ? 'chosen' : ''}`} to={`/products?gender=${gender}`}>All</Link>
       { categories.map(category => (
-        <Link key={category.id} to={`/products?gender=${category.gender}&cat=${category.id}`}>{ category.name }</Link>
+        <Link className={`filter-button ${category.id === categoryId ? 'chosen' : ''}`} key={category.id} to={`/products?gender=${ category.gender }&cat=${ category.id }`}>{ category.name }</Link>
       ))}
+      </div>
     </>
   )
 }

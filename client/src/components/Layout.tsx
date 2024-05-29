@@ -7,7 +7,7 @@ function Layout() {
     <>
       <NavigationBar /> 
 
-      <div className="full-height margin-0-20">
+      <div className="content margin-20-20">
         <Outlet />
       </div>
 
