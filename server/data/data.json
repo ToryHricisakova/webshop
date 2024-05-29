@@ -359,10 +359,6 @@
     ],
     "cart": [
         {
-            "productId": 1,
-            "userId": 0
-        },
-        {
             "productId": 3,
             "userId": 0
         },
@@ -445,10 +441,6 @@
         {
             "productId": 1,
             "userId": 1
-        },
-        {
-            "productId": 1,
-            "userId": 0
         },
         {
             "productId": 1,

@@ -1,7 +1,6 @@
 import React from 'react';
 import { Product } from '../types/Product';
 
-// Define the CartForm component
 export const CartForm: React.FC = () => {
   return (
     <form className="cart-form form" action="/action_page.php">
@@ -63,14 +62,12 @@ export const CartForm: React.FC = () => {
   );
 };
 
-// Define props interface for CartItems component
 interface CartItemsProps {
   items: Product[];
   deleteCartItem: (productId: number) => void;
   totalPrice: number;
 }
 
-// Define the CartItems component
 export const CartItems: React.FC<CartItemsProps> = ({ items, deleteCartItem, totalPrice }) => {
   return (
     <div className="container">
