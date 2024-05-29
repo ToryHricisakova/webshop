@@ -4,7 +4,8 @@ import '../App.css';
 
 const Register: React.FC = () => {
   const [formData, setFormData] = useState({
-    username: '',
+    firstName: '',
+    lastName: '',
     email: '',
     password: ''
   });
@@ -45,18 +46,31 @@ const Register: React.FC = () => {
   };
 
   return (
-    <div className="register-container">
+    <div className="register">
       <h2>Register</h2>
-      <form className="register-form" onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="username">Username:</label>
-          <input
-            type="text"
-            id="username"
-            name="username"
-            value={formData.username}
-            onChange={handleChange}
-          />
+      <form className="form" onSubmit={handleSubmit}>
+        <div className="form-content">
+        <div className="line">
+          <div>
+            <label htmlFor="firstName">First name:</label>
+            <input
+              type="text"
+              id="firstName"
+              name="firstName"
+              value={formData.firstName}
+              onChange={handleChange}
+            />
+          </div>
+          <div>
+            <label htmlFor="lastName">Last name:</label>
+            <input
+              type="text"
+              id="lastName"
+              name="lastName"
+              value={formData.lastName}
+              onChange={handleChange}
+            />
+          </div>
         </div>
         <div>
           <label htmlFor="email">Email:</label>
@@ -77,6 +91,7 @@ const Register: React.FC = () => {
             value={formData.password}
             onChange={handleChange}
           />
+        </div>
         </div>
         <button type="submit">Register</button>
       </form>
