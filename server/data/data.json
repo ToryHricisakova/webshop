@@ -10,7 +10,7 @@
         {
             "id": 2,
             "name": "Box Fit Light",
-            "description": "'over-size' T-shirt with short sleeves, crew neck and drop shoulders in light, soft cotton in an oversized fit. Made in a lightweight material and a new and improved collar.",
+            "description": "'Over-size' T-shirt with short sleeves, crew neck and drop shoulders in light, soft cotton in an oversized fit. Made in a lightweight material and a new and improved collar.",
             "price": 299,
             "imagePath": "./src/assets/mp2.png"
         },
@@ -65,63 +65,63 @@
         },
         {
             "id": 10,
-            "name": "TEXTURED JACQUARD DRESS",
+            "name": "Textured Jacquard Dress",
             "description": "Short sleeveless dress with a round neck. Textured fabric detail. Waist with frayed trims. Invisible back zip fastening.",
             "price": 319,
             "imagePath": "./src/assets/wp1.png"
         },
         {
             "id": 11,
-            "name": "RIBBED FITTED DRESS WITH GATHERED DETAIL",
+            "name": "Ribbed Fitted Dress with Gathered Detail",
             "description": "Fitted round neck dress with short sleeves. Gathered detail at the waist.",
             "price": 159,
             "imagePath": "./src/assets/wp2.png"
         },
         {
             "id": 12,
-            "name": "TRF DENIM DRESS",
+            "name": "TRF Denim Dress",
             "description": "Short sleeveless dress with a round neckline. Front slit and metal zip. Contrast seam detail. Zip fastening on the back.",
             "price": 299,
             "imagePath": "./src/assets/wp3.png"
         },
         {
             "id": 13,
-            "name": "HIGH NECK KNIT SWEATER",
+            "name": "High Neck Knit Sweater",
             "description": "Long sleeve high neck sweater with ribbed trims.",
             "price": 299,
             "imagePath": "./src/assets/wp4.png"
         },
         {
             "id": 14,
-            "name": "KNIT SWEATER WITH TRIMS",
+            "name": "Knit Sweater with Trims",
             "description": "High neck sweater with long sleeves. Featuring contrast trims.",
             "price": 299,
             "imagePath": "./src/assets/wp5.png"
         },
         {
             "id": 15,
-            "name": "SOFT SWEATER",
+            "name": "Soft Sweater",
             "description": "Soft-touch sweater with a contrast ribbed round neck, long sleeves and seamless trims.",
             "price": 179,
             "imagePath": "./src/assets/wp6.png"
         },
         {
             "id": 16,
-            "name": "OPEN KNIT TOP",
+            "name": "Open Knit Top",
             "description": "Top with a round neck and long sleeves. Open knit fabric detail.",
             "price": 159,
             "imagePath": "./src/assets/wp7.png"
         },
         {
             "id": 17,
-            "name": "ASYMMETRIC TOP WITH GATHERED DETAIL",
+            "name": "Asymmetric Top with Gathered Detail",
             "description": "Top with asymmetric neckline and sleeves. Gathered detail on the sides with slim fit.",
             "price": 129,
             "imagePath": "./src/assets/wp8.png"
         },
         {
             "id": 18,
-            "name": "TULLE PRINT TOP WITH RUFFLES",
+            "name": "Tulle Print Top with Ruffles",
             "description": "Sleeveless top with a round neck and ruffle details. Draped fabric on the sides. Matching lining. Fastens at the bottom with snap-buttons.",
             "price": 229,
             "imagePath": "./src/assets/wp9.png"
@@ -332,34 +332,7 @@
         }
     ],
     "users": [
-        {
-            "id": 1,
-            "firstName": "Viktoria",
-            "lastName": "Hricisakova",
-            "email": "vh@gmail.com",
-            "password": "Vhbsxhw38fcnjhd87\\\\}"
-        }
     ],
     "cart": [
-        {
-            "productId": 8,
-            "userId": 0
-        },
-        {
-            "productId": 7,
-            "userId": 0
-        },
-        {
-            "productId": 3,
-            "userId": 1
-        },
-        {
-            "productId": 11,
-            "userId": 1
-        },
-        {
-            "productId": 13,
-            "userId": 1
-        }
     ]
 }
