@@ -17,7 +17,7 @@ export const WelcomeMessage: React.FC = () => {
 
   return (
     <div>
-      {firstName ? <h2>Welcome Back, {firstName}</h2> : <h2>Welcome</h2>}
+      {firstName ? <h2>Welcome Back, {firstName} </h2> : <h2>Welcome</h2>}
     </div>
   );
 };
