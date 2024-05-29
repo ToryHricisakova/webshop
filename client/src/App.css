@@ -494,4 +494,27 @@ footer {
   align-self: center;
 } .cart-delete-button:hover {
   text-decoration: underline;
-  }
+}
+
+.product {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.product-box {
+  border: var(--primary-color) solid 1px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 50%;
+  background-color: #fff;
+}
+
+.product-details {
+  padding: 20px;
+}

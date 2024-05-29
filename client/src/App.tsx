@@ -19,7 +19,7 @@ function App() {
               <Route index element={<Home />} />
               <Route path="/cart" element={<Cart />} />
               <Route path="/products" element={<Products />} />
-              <Route path="/product/:product" element={<Product />} />
+              <Route path="/product/:productId" element={<Product />} />
               <Route path="/register" element={<Register />} />
             </Route>
           </Routes>
