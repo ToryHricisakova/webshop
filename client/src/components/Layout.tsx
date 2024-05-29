@@ -1,23 +1,26 @@
 import { Link, Outlet } from "react-router-dom";
 import footerLogo from '../assets/itu-logo-white.svg';
 import NavigationBar from "./NavigationBar.tsx";
+import CategoryList from "./CategoryList";
 
 function Layout() {
   return (
     <>
       <NavigationBar /> 
 
-      <div className="full-height margin-0-20">
+      <div className="content margin-20-20">
         <Outlet />
       </div>
 
       <footer>
         <div className="footer-nav">
-          <Link to="/products?gender=Male">Men</Link>
-          <div className="indent">
+          <div>
+            <Link className="footer-link" to="/products?gender=Male">Men</Link>
+            <CategoryList gender="Male"/>
           </div>
-          <Link to="/products?gender=Female">Women</Link>
-          <div className="indent">
+          <div>
+            <Link className="footer-link" to="/products?gender=Female">Women</Link>
+            <CategoryList gender="Female"/>
           </div>
         </div>
         <div className="footer-right">

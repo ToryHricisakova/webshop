@@ -8,9 +8,7 @@ const ProductPage: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
 
   let fetchQuery = `http://localhost:3000/products/${productId}`
-  console.log(fetchQuery)
 
-  console.log(productId)
   useEffect(() => {
     fetch(`${fetchQuery}`)
       .then(response => {

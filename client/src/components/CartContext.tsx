@@ -28,7 +28,6 @@ const CartNumberProvider = ({ children }: { children: ReactNode }) => {
         return response.json();
       })
       .then(data => {
-        console.log(data);
         setCartNumber(data.length);
       })
       .catch(error => {

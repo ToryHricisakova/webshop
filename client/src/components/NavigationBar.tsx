@@ -15,8 +15,8 @@ function NavigationBar() {
   }, [updateCartNumber]);
 
   useEffect(() => {
-    const storedFirstName = localStorage.getItem('firstName');
-    setIsLoggedIn(!!storedFirstName);
+    const storedUserId = localStorage.getItem('userId');
+    setIsLoggedIn(!!storedUserId);
   }, []);
 
   const onLogout = () => {
@@ -28,23 +28,17 @@ function NavigationBar() {
   return (
     <nav>
       <div className="topnav-logo">
-        <Link to="/">
+        <Link to="/" style={{display: 'flex', gap: '20px', alignItems: 'center'}}>
           <img src={logo} alt="logo" />
-          <p className="navbar-brand">ITU STYLE</p>
+          <h3 className="navbar-brand">ITU STYLE</h3>
         </Link>
       </div>
       <div className="topnav">
-        <Link to="/products?gender=Male">Men</Link>
-        <Link to="/products?gender=Female">Women</Link>
+        <Link className="topnav-button" to="/products?gender=Male">Men</Link>
+        <Link className="topnav-button" to="/products?gender=Female">Women</Link>
       </div>
       <div className="topnav">
-        <DarkMode />
-        <div className="topnav-user-login">
-          {!isLoggedIn && <Link to="/register">Login</Link>}
-          </div>
-        <div className="topnav-user-logout">
-          {isLoggedIn && <button onClick={onLogout}>Logout</button>}
-          </div>
+        <DarkMode/>
         <div className="topnav-cart">
           <Link to="/cart">
             <svg
@@ -65,6 +59,12 @@ function NavigationBar() {
             </svg>
             <span className="cart-number" id="cart-number">{cartNumber}</span>
           </Link>
+        </div>
+        <div>
+          {!isLoggedIn && <Link className="topnav-button" to="/register">Login</Link>}
+        </div>
+        <div>
+          {isLoggedIn && <button className="topnav-button" onClick={onLogout}>Logout</button>}
         </div>
       </div>
     </nav>

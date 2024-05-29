@@ -11,9 +11,6 @@ function ProductsFilter({ gender, categoryId }: { gender: string | null , catego
   if (gender && categoryId) fetchQuery += `/`;
   if (categoryId) fetchQuery += `categories/${categoryId}`;
 
-  console.log(gender, categoryId)
-  console.log(fetchQuery)
-
   // Fetches products from server
   useEffect(() => {
     fetch(`${fetchQuery}`, {
