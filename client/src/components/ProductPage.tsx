@@ -1,13 +1,13 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { Product } from '../types/Product';
 
-const ProductPage: React.FC = () => {
+export default function ProductPage() {
   const { productId } = useParams();
   const [product, setProduct] = useState<Product | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  let fetchQuery = `http://localhost:3000/products/${productId}`
+  const fetchQuery = `http://localhost:3000/products/${productId}`
 
   useEffect(() => {
     fetch(`${fetchQuery}`)
@@ -21,7 +21,7 @@ const ProductPage: React.FC = () => {
         data => setProduct(data))
       .catch(
         error => setError(error.message));
-  }, [productId]);
+  }, [fetchQuery]);
 
   if (error) {
     return <div>Error: {error}</div>;
@@ -39,6 +39,4 @@ const ProductPage: React.FC = () => {
       <p>${product.price}</p>
     </div>
   );
-};
-
-export default ProductPage;
+}

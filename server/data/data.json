@@ -332,7 +332,51 @@
         }
     ],
     "users": [
+        {
+            "id": 1,
+            "firstName": "ViktOria",
+            "lastName": "kmkMCSKL",
+            "email": "jfjsbc@gmail.com",
+            "password": "Hkla3ejn*"
+        },
+        {
+            "id": 2,
+            "firstName": "kjncsk",
+            "lastName": "sdjcnsjnc",
+            "email": "sjhcb@gmail.com",
+            "password": "Vjnxhw34*^"
+        },
+        {
+            "id": 3,
+            "firstName": "gcndn",
+            "lastName": "nfgd",
+            "email": "jnjjk@ekmcke.com",
+            "password": "dnbfC56^*"
+        },
+        {
+            "id": 4,
+            "firstName": "Vikt",
+            "lastName": "Hric",
+            "email": "vik@gmail.com",
+            "password": "Vthbc45^*"
+        }
     ],
     "cart": [
+        {
+            "productId": 8,
+            "userId": 1
+        },
+        {
+            "productId": 10,
+            "userId": 1
+        },
+        {
+            "productId": 17,
+            "userId": 1
+        },
+        {
+            "productId": 2,
+            "userId": 4
+        }
     ]
 }

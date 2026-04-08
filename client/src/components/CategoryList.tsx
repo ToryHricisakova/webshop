@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Category } from "../types/Category";
 
-function CategoryList({ gender }: { gender: string }) {
+export default function CategoryList({ gender }: { gender: string }) {
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -37,5 +37,3 @@ function CategoryList({ gender }: { gender: string }) {
     </>
   );
 }
-
-export default CategoryList;

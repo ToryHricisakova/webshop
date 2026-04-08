@@ -3,7 +3,7 @@ import SortByCategories from '../components/SortByCategories';
 import ProductsFilter from '../components/Products'
 
 
-function Products() {
+export default function Products() {
   const [searchParams] = useSearchParams();
   const gender = searchParams.get('gender');
   const categoryIdParam: string | null = searchParams.get('cat');
@@ -18,6 +18,3 @@ function Products() {
     </div>
   );
 }
-
-export default Products;
-

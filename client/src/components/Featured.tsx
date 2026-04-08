@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Product } from "../types/Product"; // Imports interface for Product
 import ProductCard from "./ProductCard";
 
-function Featured() {
+export default function Featured() {
   const [products, setProducts] = useState<Product[]>([]);
   const [error, setError] = useState<string | null>(null);
 
@@ -35,5 +35,3 @@ function Featured() {
     </>
   );
 }
-
-export default Featured;

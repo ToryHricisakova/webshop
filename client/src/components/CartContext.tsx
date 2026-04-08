@@ -33,7 +33,7 @@ const CartNumberProvider = ({ children }: { children: ReactNode }) => {
       .catch(error => {
         console.error('There was an error fetching the cart data:', error);
       });
-  }, []);
+  }, [userId]);
 
   return (
     <CartNumberContext.Provider value={{ cartNumber, setCartNumber, updateCartNumber }}>

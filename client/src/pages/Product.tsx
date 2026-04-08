@@ -1,9 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { Product } from '../types/Product';
 import AddToCartButton from '../components/AddToCartButton'
 
-const ProductPage: React.FC = () => {
+export default function ProductPage() {
   const { productId } = useParams();
   const [product, setProduct] = useState<Product | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -42,6 +42,4 @@ const ProductPage: React.FC = () => {
       </div>
     </div>
   );
-};
-
-export default ProductPage;
+}

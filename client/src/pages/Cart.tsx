@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Product } from '../types/Product';
-import { CartForm, CartItems } from '../components/CartComponents';
+import CartForm, { CartItems } from '../components/CartComponents';
 import { useCartNumber } from "../components/CartContext";
 
-const Cart: React.FC = () => {
+export default function Cart() {
   const [items, setItems] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
   const userId: number = parseInt(localStorage.getItem('userId') || '0');
@@ -26,7 +26,7 @@ const Cart: React.FC = () => {
 
   useEffect(() => {
     fetchCartItems();
-  }, [userId]);
+  }, [userId, fetchCartItems]);
 
   useEffect(() => {
     updateCartNumber();
@@ -43,7 +43,7 @@ const Cart: React.FC = () => {
       }
 
       // After successful deletion, fetch the updated list of items
-      fetchCartItems();
+      await fetchCartItems();
     } catch (error) {
       console.error('Error deleting item:', error);
     }
@@ -72,5 +72,3 @@ const Cart: React.FC = () => {
     </div>
   );
 };
-
-export default Cart;

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Category } from '../types/Category'
 
-function SortByCategories({ gender, categoryId }: { gender: string | null, categoryId: number | null }) {
+export default function SortByCategories({ gender, categoryId }: { gender: string | null, categoryId: number | null }) {
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [error, setError] = useState<string | null>(null);
@@ -40,4 +40,3 @@ function SortByCategories({ gender, categoryId }: { gender: string | null, categ
   )
 }
 
-export default SortByCategories;

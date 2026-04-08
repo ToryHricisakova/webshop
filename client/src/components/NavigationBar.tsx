@@ -5,7 +5,7 @@ import {useEffect, useState } from 'react'
 import { useCartNumber } from './CartContext';
 import { handleLogout } from "./WelcomeMessage.tsx";
 
-function NavigationBar() {
+export default function NavigationBar() {
   const { cartNumber, updateCartNumber } = useCartNumber();
   const [isLoggedIn, setIsLoggedIn] = useState(false);
 
@@ -70,5 +70,3 @@ function NavigationBar() {
     </nav>
   );
 }
-
-export default NavigationBar;

@@ -3,7 +3,7 @@ import { Product } from "../types/Product";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 
-function ProductCard({ product }: { product: Product }) {
+export default function ProductCard({ product }: { product: Product }) {
   const [error, setError] = useState<string | null>(null);
   const [featured, setFeatured] = useState<boolean>(false);
 
@@ -47,5 +47,3 @@ function ProductCard({ product }: { product: Product }) {
     </div>
   );
 }
-
-export default ProductCard;

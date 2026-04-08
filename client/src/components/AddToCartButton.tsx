@@ -1,6 +1,6 @@
-import { useCartNumber } from "../components/CartContext"
+import { useCartNumber } from "./CartContext.tsx"
 
-function AddToCartButton({ productId } : {productId: number}) {
+export default function AddToCartButton({ productId } : {productId: number}) {
   const { updateCartNumber } = useCartNumber();
   const userId: number = parseInt(localStorage.getItem('userId') || '0');
 
@@ -37,5 +37,3 @@ function AddToCartButton({ productId } : {productId: number}) {
     <button className="card-button" onClick={ pressed }>Add to cart</button>
   );
 }
-
-export default AddToCartButton;

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Product } from "../types/Product"; // Imports interface for Product
 import ProductCard from "./ProductCard";
 
-function ProductsFilter({ gender, categoryId }: { gender: string | null , categoryId: number | null } ) {
+export default function ProductsFilter({ gender, categoryId }: { gender: string | null , categoryId: number | null } ) {
   const [products, setProducts] = useState<Product[]>([]);
   const [error, setError] = useState<string | null>(null);
 
@@ -40,5 +40,3 @@ function ProductsFilter({ gender, categoryId }: { gender: string | null , catego
     </>
   );
 }
-
-export default ProductsFilter;

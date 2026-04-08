@@ -2,7 +2,7 @@ import React from 'react';
 import { Product } from '../types/Product';
 import CartMessage from '../components/CartMessage';
 
-export const CartForm: React.FC = () => {
+export default function CartForm(){
   return (
     <form className="cart-form form" action="/action_page.php">
       <div className="form-content">
@@ -61,7 +61,7 @@ export const CartForm: React.FC = () => {
       <button disabled>Buy now</button>
     </form>
   );
-};
+}
 
 interface CartItemsProps {
   items: Product[];

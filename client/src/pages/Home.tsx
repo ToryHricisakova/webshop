@@ -2,7 +2,7 @@ import Featured from "../components/Featured.tsx"
 import WelcomeMessage from '../components/WelcomeMessage.tsx';
 
 
-function Home() {
+export default function Home() {
   return (
     <>
       <div className="container">
@@ -13,5 +13,3 @@ function Home() {
     </>
   )
 }
-
-export default Home;

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../App.css';
 
-const Register: React.FC = () => {
+export default function Register() {
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -26,7 +26,7 @@ const Register: React.FC = () => {
     const { firstName, lastName, email, password } = formData;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/; // Added special character condition
-    let formErrors: string[] = [];
+    const formErrors: string[] = [];
 
     if (!firstName.match(/^[A-Za-z]+$/)) {
       formErrors.push("First name should only contain alphabetic characters.");
@@ -136,6 +136,4 @@ const Register: React.FC = () => {
       </form>
     </div>
   );
-};
-
-export default Register;
+}

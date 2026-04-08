@@ -3,7 +3,7 @@ import footerLogo from '../assets/itu-logo-white.svg';
 import NavigationBar from "./NavigationBar.tsx";
 import CategoryList from "./CategoryList";
 
-function Layout() {
+export default function Layout() {
   return (
     <>
       <NavigationBar /> 
@@ -30,7 +30,7 @@ function Layout() {
           <p style={{ textAlign: "right" }}>
             ITU styles
             <br />
-            Some address 22
+            Rued Langgaards Vej 7, 2300 Copenhagen
             <br />
             Denmark
           </p>
@@ -39,5 +39,3 @@ function Layout() {
     </>
   );
 }
-
-export default Layout;
